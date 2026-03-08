@@ -1,0 +1,11 @@
+BACA TERLEBIH DAHULU YA MANTEMANNNNN
+
+
+
+FOLDER pendaftaran_siswa dan sekolah_db dipindah ke folder C:xampp\mysql\data
+
+dan untuk folder pendaftaran-siswa dan websekul dipindah ke folder c:xampp\htdocs
+
+
+
+thankkkyoooo

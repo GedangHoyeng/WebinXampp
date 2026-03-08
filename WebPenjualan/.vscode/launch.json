@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Launch Website in Chrome",
+            "type": "chrome",
+            "request": "launch",
+            "url": "http://localhost/WebPenjualan",
+            "webRoot": "${workspaceFolder}"
+        }
+    ]
+}

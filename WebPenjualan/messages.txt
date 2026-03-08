@@ -1,0 +1,21 @@
+Tanggal: 2025-10-13 06:00:19
+Nama: Hura
+Email: admin@example.com
+Pesan:
+ok
+--------------------------------------------------
+
+Tanggal: 2025-10-13 06:02:26
+Nama: Satrio
+Email: trio@gmail.com
+Pesan:
+Sangat bagus desainnya, Bintang 5
+--------------------------------------------------
+
+Tanggal: 2025-11-10 03:38:32
+Nama: Satrio
+Email: admin@example.com
+Pesan:
+ok
+--------------------------------------------------
+
